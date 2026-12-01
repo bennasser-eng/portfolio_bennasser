@@ -34,26 +34,71 @@
             <article class="project-h-card">
                 <div class="project-h-info">
                     <div class="project-h-header">
-                        <h2>AgriGuard-RAG — Assistant Réglementaire Phytosanitaire</h2>
+                        <h2>AgriGuard-RAG — Plant Protection Regulatory Assistant</h2>
                         <span class="badge">Agentic RAG | NLP | LLM</span>
                     </div>
-                    <p>Système RAG hybride et agentique pour l'interrogation de la réglementation phytosanitaire française (E-Phy), indexant 5 277 fiches officielles.</p>
+                    <p>Hybrid agentic RAG system for querying French plant protection regulation (E-Phy), indexing 5,277 official records.</p>
                     <ul>
-                        <li><strong>Routage d'intention dynamique :</strong> Classification hybride (heuristiques + TF-IDF / Logistic Regression) pour aiguiller les requêtes simples ou complexes.</li>
-                        <li><strong>Recherche hybride &amp; Fusion RRF :</strong> Indexation vectorielle sur <em>Qdrant Cloud</em> associant embeddings denses (FastEmbed) et sparse (BM25) avec reclassement par <em>Reciprocal Rank Fusion</em> et filtrage par métadonnées (AMM, culture).</li>
-                        <li><strong>Agent de raisonnement (Agentic RAG) :</strong> Décomposition automatique de requêtes complexes en sous-problèmes indépendants, extraction parallèle et synthèse sans hallucination via l'API <em>Groq Cloud</em>.</li>
-                        <li><strong>Mise en production :</strong> Déploiement cloud sécurisé (gestion des secrets, gestion du cache mémoire et interface de dialogue interactive).</li>
+                        <li><strong>Dynamic intent routing:</strong> Hybrid classification (heuristics + TF-IDF / Logistic Regression) to route simple or complex queries.</li>
+                        <li><strong>Hybrid search &amp; RRF fusion:</strong> Vector indexing on <em>Qdrant Cloud</em> combining dense embeddings (FastEmbed) and sparse retrieval (BM25), with <em>Reciprocal Rank Fusion</em> reranking and metadata filtering (AMM, crop).</li>
+                        <li><strong>Reasoning agent (Agentic RAG):</strong> Automatic decomposition of complex queries into independent sub-problems, parallel extraction and hallucination-free synthesis via the <em>Groq Cloud</em> API.</li>
+                        <li><strong>Production (v2):</strong> FastAPI backend and React chat interface, Qdrant Cloud, secure secret management.</li>
                     </ul>
                     <ul class="tech-tags">
-                        <li>Python</li><li>Qdrant Cloud</li><li>Groq API</li><li>FastEmbed</li><li>BM25</li><li>Scikit-learn</li><li>RRF Fusion</li><li>Streamlit</li><li>Agentic RAG</li>
-                        <a href="https://agriguard-rag-a.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo (v1)
-                    </a>
+                        <li>Python</li><li>Qdrant Cloud</li><li>Groq API</li><li>FastEmbed</li><li>BM25</li><li>Scikit-learn</li><li>RRF Fusion</li><li>FastAPI</li><li>React</li><li>Agentic RAG</li>
                     </ul>
                 </div>
                 <div class="project-h-btn">
                     <a href="https://github.com/bennasser-eng/AgriGuard-RAG" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
                         <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                </div>
+            </article>
+
+            <!-- SEMA-PICTO -->
+            <article class="project-h-card">
+                <div class="project-h-info">
+                    <div class="project-h-header">
+                        <h2>SEMA-PICTO — Controlled Pictogram Generation</h2>
+                        <span class="badge">Multimodal AI | NLP | Diffusion</span>
+                    </div>
+                    <p>Multimodal framework for the controlled generation of ARASAAC pictograms for augmentative and alternative communication (AAC).</p>
+                    <ul>
+                        <li><strong>Semantic evaluation:</strong> Evaluation of Pantagruel (French self-supervised JePA encoders) on French WikiNER NER — Pantagruel-Camtok 74.6% F1, CamemBERT 89.1%, RoBERTa 81.2%.</li>
+                        <li><strong>Controlled generation:</strong> LoRA fine-tuning of Stable Diffusion and AnyLoRA on ARASAAC pictograms, guided by an MLP-based Judge (reward model) scoring stylistic compliance from Brenner sharpness, Shannon entropy, CLIP alignment and MobileViT confidence.</li>
+                        <li><strong>Results:</strong> Stylistic validation score 0.88 for standardized symbols vs 0.01 for realistic imagery; best configuration (AnyLoRA): KID 0.059, Judge score 0.981.</li>
+                    </ul>
+                    <ul class="tech-tags">
+                        <li>Python</li><li>PyTorch</li><li>LoRA</li><li>PEFT</li><li>Stable Diffusion</li><li>JEPA</li><li>CLIP</li><li>Multimodal AI</li>
+                    </ul>
+                </div>
+                <div class="project-h-btn">
+                    <a href="https://github.com/bennasser-eng/SEMA-PICTO" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                        <i class="fa-brands fa-github"></i>GitHub
+                    </a>
+                </div>
+            </article>
+
+            <!-- MyWorld -->
+            <article class="project-h-card">
+                <div class="project-h-info">
+                    <div class="project-h-header">
+                        <h2>MyWorld — Small Language Model from Scratch</h2>
+                        <span class="badge">LLM | NLP | PyTorch</span>
+                    </div>
+                    <p>Small language model built from scratch: multilingual byte-level BPE tokenizer and a from-scratch Transformer (encoder + decoder) in PyTorch.</p>
+                    <ul>
+                        <li><strong>Tokenizer:</strong> Byte-level BPE, 8,192 vocabulary, 5 languages (English, French, Spanish, Arabic, Chinese).</li>
+                        <li><strong>Architecture:</strong> From-scratch Transformer (encoder + decoder) in PyTorch — pre-norm RMSNorm, multi-head attention with KV cache, weight tying.</li>
+                        <li><strong>Next step:</strong> Training the dense base model, then scaling with Mixture-of-Experts and publishing on Hugging Face.</li>
+                    </ul>
+                    <ul class="tech-tags">
+                        <li>Python</li><li>PyTorch</li><li>BPE</li><li>Transformer</li><li>Tokenization</li>
+                    </ul>
+                </div>
+                <div class="project-h-btn">
+                    <a href="https://github.com/bennasser-eng/MyWorld" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                        <i class="fa-brands fa-github"></i>GitHub
                     </a>
                 </div>
             </article>
@@ -65,8 +110,8 @@
                         <h2>Deep Learning on Chest Radiographs</h2>
                         <span class="badge">Computer Vision & Deep Learning</span>
                     </div>
-                    <p>-Classification of more than 20\,000 medical images into four categories, with data augmentation and the use of CNNs as well as Transfer Learning methods based on ResNet18 and EfficientNet.</p>
-                    <p>-Comparative evaluation of ResNet-18, EfficientNet, and a CNN developed from scratch, highlighting the performance gains provided by Transfer Learning.</p>
+                    <p>Classification of more than 20,000 medical images into four categories, with data augmentation and the use of CNNs as well as Transfer Learning methods based on ResNet18 and EfficientNet.</p>
+                    <p>Comparative evaluation of ResNet-18, EfficientNet, and a CNN developed from scratch, highlighting the performance gains provided by Transfer Learning.</p>
                     <ul class="tech-tags">
                         <li>Python</li><li>PyTorch</li><li>CNN</li><li>Transfer Learning</li><li>ResNet-18</li><li>EfficientNet</li><li>Pandas</li>
                     </ul>
@@ -85,10 +130,10 @@
                         <h2>Climate Sentiment Analyzer</h2>
                         <span class="badge">NLP & Deep Learning</span>
                     </div>
-                    <p>-Sentiment analysis applied to texts from Twitter related to climate issues.</p>
-                    <p>-Comparative benchmark (RNN, LSTM, BERT): performance analysis (F1-score, precision, recall) illustrating BERT’s advantage on large datasets and LSTM’s robustness on limited data.</p>
+                    <p>Sentiment analysis applied to texts from Twitter related to climate issues.</p>
+                    <p>Comparative benchmark (RNN, LSTM, BERT): performance analysis (F1-score, precision, recall) illustrating BERT’s advantage on large datasets and LSTM’s robustness on limited data.</p>
                     <ul class="tech-tags">
-                        <li>Python</li><li>Pythorch</li><li>Hugging-Face Transformers</li><li>BERT</li><li>LSTM/RNN</li><li>Pandas</li>
+                        <li>Python</li><li>PyTorch</li><li>Hugging-Face Transformers</li><li>BERT</li><li>LSTM/RNN</li><li>Pandas</li>
                     </ul>
                 </div>
                 <div class="project-h-btn">
@@ -111,7 +156,7 @@
                         <h2>Information System for a Specialized Grocery Store</h2>
                         <span class="badge">Database(SQL) & Software(Java)</span>
                     </div>
-                    <p>Design of a database and a textual Java application to manage local and bulk products, with a focus on data integrity, Disponibility and synchronization.</p>
+                    <p>Design of a database and a textual Java application to manage local and bulk products, with a focus on data integrity, Availability and synchronization.</p>
                     <ul class="tech-tags">
                         <li>SQL Language (MySQL)</li><li>Oracle Platform</li><li>Java Language</li><li>Adminer Platform</li>
                     </ul>
@@ -130,7 +175,7 @@
                         <h2>Deca Compiler</h2>
                         <span class="badge">Compiler & Software</span>
                     </div>
-                    <p>Development of a compiler for a subset of the Java language(DECA), with lexical, syntactic, and semantic analysis, and code generation, with a focys on tests and performance.</p>
+                    <p>Development of a compiler for a subset of the Java language (DECA), with lexical, syntactic, and semantic analysis, and code generation, with a focus on tests and performance.</p>
                     <ul class="tech-tags">
                         <li>Java Language</li><li>ANTLR Language</li><li>Maven Compiler</li><li>Jacoco Tool</li><li>Unit Tests</li>
                     </ul>
@@ -170,7 +215,7 @@
                         <h2>Implementation of a Graphical Library in C</h2>
                         <span class="badge">Software Engineering</span>
                     </div>
-                    <p>Development of a library dedicated to the creation of graphical user interfaces with event handling and modular architecture,with focus on performance and portability.</p>
+                    <p>Development of a library dedicated to the creation of graphical user interfaces with event handling and modular architecture, with focus on performance and portability.</p>
                     <ul class="tech-tags">
                         <li>C Language</li><li>Unitary Tests</li><li>Git</li><li>CLion Platform</li><li>Graphical User Interface (GUI)</li>
                     </ul>

@@ -41,14 +41,13 @@
                         <li>Reimplementation and critical evaluation of the Hierarchical Feature Engineering (HFE) approach to exploit the taxonomic structure of microbiome data.</li>
                         <li>Proposal and implementation of Statistical Feature Engineering (SFE), a feature selection method combining taxonomic aggregation, statistical tests, false discovery rate control, and redundancy filtering.</li>
                         <li>Design of a rigorous experimental protocol with nested cross-validation, cross-study validation, noise robustness analysis, and high-dimensionality impact study.</li>
-                        <li>Concluding that SFE is effective for microbiome classification where the number of bacteria in a sample exceeds the number of examples.</li>
+                        <li>SFE keeps predictive performance with far fewer features (F1 ~0.70 with ~25 features vs 2,520 on one study); overall, taxonomic information does not systematically improve predictive performance.</li>
                     </ul>
                     <ul class="tech-tags">
                         <li>Bioinformatics</li><li>Microbiome</li><li>Machine Learning</li><li>Scikit-learn</li><li>Scipy</li><li>Zotero</li><li>Feature Selection</li><li>Nested CV</li>
                     </ul>
                     <div class="btn-group">
                         <a href="docs/Rapport_microbiome.pdf" target="_blank" class="btn btn-outline"><i class="fa-solid fa-file-pdf"></i>View report</a>
-                        <a href="https://github.com/bennasser-eng/microbiome_research" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-brands fa-github"></i>GitHub</a>
                     </div>
                 </div>
             </article>
@@ -61,9 +60,9 @@
                     <p class="timeline-meta">LIG Laboratory (Getalp team) - UGA</p>
                     <p class="timeline-role">Multimodal artificial intelligence research</p>
                     <ul>
-                        <li>Evaluation of language models (Pantagruel, Camembert, and RoBERTa) on a Named Entity Recognition (NER) benchmark.</li>
+                        <li>Evaluation of French encoders (Pantagruel, CamemBERT, and RoBERTa) on a Named Entity Recognition (NER) benchmark — French WikiNER: Pantagruel-Camtok 74.6% F1, CamemBERT 89.1%, RoBERTa 81.2%.</li>
                         <li>Engineered an end-to-end pictogram generation pipeline conditioned on text-derived semantic representations, combining multimodal observation extraction (Qwen-VL) with LLM-driven contextual enrichment (GPT).</li>
-                        <li>Covered the full ML lifecycle from synthetic dataset curation to diffusion model fine-tuning and inference, evaluated via a dual framework (LLM-as-a-Judge and quantitative metrics) to control the quality of the generated outputs.</li>                       
+                        <li>Covered the full ML lifecycle from synthetic dataset curation to diffusion model fine-tuning and inference, evaluated via a dual framework: an MLP-based Judge (reward model) scoring stylistic compliance from Brenner sharpness, Shannon entropy, CLIP alignment and MobileViT confidence, plus distribution metrics (KID) — stylistic validation score 0.88 for standardized symbols vs 0.01 for realistic imagery.</li>                       
                     </ul>
                     <ul class="tech-tags">
                         <li>NLP</li><li>Diffusion Models</li><li>Generative Models</li><li>JEPA</li><li>LoRA</li><li>PEFT</li><li>Fine-tuning</li><li>Multimodal AI</li>
